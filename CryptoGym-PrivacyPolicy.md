@@ -1,7 +1,7 @@
 # Privacy Policy — CryptoGym
 
 **Effective Date:** April 17, 2026
-**Last Updated:** April 17, 2026
+**Last Updated:** December 29, 2026
 
 ## 1. Introduction
 
@@ -9,30 +9,30 @@ CryptoGym ("we," "our," or "us") is the developer and operator of this applicati
 
 **CryptoGym is an educational simulator. It is not a cryptocurrency exchange, not a broker-dealer, not a money services business, and not a gambling or gaming-of-chance service.** See Section 2 for a full description of the nature of the service.
 
-For questions or concerns about this Privacy Policy, please use the contact information provided inside the App (Settings → About → Contact).
+For questions or concerns about this Privacy Policy, email dmitriyveselov8@gmail.com.
 
 ## 2. Nature of the Service — Educational Simulator Only
 
 CryptoGym is a virtual trading simulator designed exclusively for education and practice. You should clearly understand the following:
 
 - **No real money is ever involved.** The App does not accept deposits or withdrawals and does not process any real-world payments for trading activity.
-- **All balances are virtual.** Every account begins with a simulated balance used solely for learning and practice.
+- **All balances are virtual.** Each profile starts with a simulated balance used solely for learning and practice.
 - **No real cryptocurrency is bought, sold, stored, or transferred.** The App uses market price data for educational purposes; no actual transactions occur on any blockchain or exchange.
 - **No custody of assets.** We do not hold, custody, or have access to user funds, wallets, private keys, seed phrases, or exchange accounts.
 - **Not a broker-dealer, exchange, or money transmitter.** CryptoGym is not registered as, and does not operate as, a securities broker-dealer, commodities broker, cryptocurrency exchange, money services business, or money transmitter in the United States or any other jurisdiction.
-- **Not gambling.** The App does not offer games of chance, wagering, lotteries, or any opportunity to win real money or anything of monetary value. Simulated outcomes are derived from real market price data applied to virtual balances, solely to teach trading mechanics.
+- **Not gambling.** Features such as spins and slots use random outcomes and virtual rewards. Virtual credits cannot be redeemed for money or prizes of real-world value. Simulated prices may include locally generated movements based on market data.
 - **Not financial advice.** Nothing in the App constitutes investment, financial, tax, or legal advice. Any decisions you later make in real-world markets are your sole responsibility.
 
 ## 3. Age Restriction — Children's Privacy (COPPA)
 
-CryptoGym is intended for users 13 years of age and older. We do not knowingly collect personal information from children under 13. If we discover that a child under 13 has provided us with personal information, we will promptly delete that information. Parents or guardians who believe their child under 13 has provided us with personal data may reach us through the contact information in the App.
+CryptoGym is intended for users 13 years of age and older. We do not knowingly collect personal information from children under 13. If we discover that a child under 13 has provided us with personal information, we will promptly delete that information. Parents or guardians who believe their child under 13 has provided us with personal data may reach us by emailing dmitriyveselov8@gmail.com.
 
 This practice is consistent with the Children's Online Privacy Protection Act (COPPA).
 
 ## 4. Information We Collect
 
 ### Information You Provide Directly
-- Account information: name, email address, username, and profile preferences you enter during registration or setup.
+- Your username, avatar and profile background are saved on your device. You can use the App without registering an email address.
 - Support and feedback communications you send us.
 
 ### Information Collected Automatically
@@ -48,7 +48,7 @@ Because CryptoGym is a simulator, we do not collect, process, or store any real 
 ## 5. How We Use Your Information
 
 We use the information we collect to:
-- Create and manage your account.
+- Save your profile and preferences on your device.
 - Personalize your in-app experience.
 - Analyze usage trends and improve App functionality.
 - Measure marketing campaigns and install attribution.
@@ -63,11 +63,12 @@ We integrate the following third-party services, which may independently collect
 
 | Service | Purpose | Privacy Policy |
 |---|---|---|
-| Google Firebase (Authentication, Cloud Messaging, Remote Config) | Account services, push notifications, feature configuration | policies.google.com/privacy |
+| Firebase Cloud Messaging | Push notifications | policies.google.com/privacy |
 | Google Analytics for Firebase | In-app usage analytics and behavioral metrics | policies.google.com/privacy |
-| Google Analytics (GA4) | Aggregate product analytics | policies.google.com/privacy |
 | Firebase Crashlytics | Crash reporting and stability diagnostics | policies.google.com/privacy |
-| Google AdMob | In-app advertising | policies.google.com/technologies/ads |
+| Firebase Remote Config | Uses a Firebase installation ID to retrieve settings, including the ad provider | [Firebase privacy](https://firebase.google.com/support/privacy) |
+| Google AdMob and User Messaging Platform | Advertising, measurement and privacy choices | [Google advertising](https://policies.google.com/technologies/ads) |
+| TradPlus and TradPlus Exchange (TPX) | Ad auctions, delivery, measurement and fraud prevention | [TradPlus privacy policy](https://www.tradplusad.com/en/privacy-policy) |
 | AppsFlyer | Mobile install attribution and marketing analytics | appsflyer.com/legal/privacy-policy |
 | Yandex AppMetrica | Mobile product analytics and crash diagnostics | yandex.com/legal/confidential |
 
@@ -75,17 +76,19 @@ These third parties operate under their own privacy policies and may combine inf
 
 ## 7. Advertising
 
-The App displays ads served by Google AdMob. AdMob and its partners may use your device's Advertising ID and usage data to show you interest-based (personalized) ads.
+The App can use Google AdMob or TradPlus Exchange (TPX). The configuration loaded at startup selects one provider for that session. The selected provider and its advertising partners may process your advertising ID, IP address, device model, operating system, network type, app activity, ad placement, impressions and interactions. They use this information to select and deliver ads, measure performance, prevent fraud and, where permitted, personalize ads.
 
-You can opt out of personalized advertising at any time:
-- **On Android:** Settings → Google → Ads → Opt out of Ads Personalization, or reset your Advertising ID.
-- You may also visit: adssettings.google.com
+When TPX serves an ad, the App reports the ad source, format, ad unit and estimated revenue, when available, to Google Analytics for Firebase and AppMetrica. We also record ad requests, errors and reward events to troubleshoot delivery.
 
-Opting out does not remove ads from the App; it means ads will no longer be tailored based on your interests.
+Sharing this information for advertising across apps may qualify as a sale, sharing or targeted advertising under applicable U.S. state laws.
+
+In supported U.S. states, versions with in-app privacy choices offer Settings → Your Privacy Choices. Open the form, select “Don’t sell or share my data” and tap “Save and close”. You can revisit this setting to change your choice. Google applies your selection to subsequent AdMob ad requests. You may continue to see ads.
+
+For requests about TradPlus, its partners or other recipients, or if the setting is unavailable, email dmitriyveselov8@gmail.com.
 
 ## 8. How We Share Your Information
 
-We do not sell your personal information. We share information only in the following circumstances:
+We disclose personal information to the providers listed in Section 6 for the purposes described there. Section 7 explains advertising disclosures and your choices. We may also disclose information in the following circumstances:
 
 - **Service providers:** with the third parties listed in Section 6 to operate, measure, and improve the App.
 - **Legal requirements:** when required by law, court order, subpoena, or governmental authority.
@@ -99,11 +102,11 @@ If you are a California resident, you have the following rights under the Califo
 - **Right to Know** — request disclosure of the categories and specific pieces of personal information we have collected about you.
 - **Right to Delete** — request deletion of your personal information, subject to certain exceptions.
 - **Right to Correct** — request correction of inaccurate personal information.
-- **Right to Opt Out of Sale/Sharing** — we do not sell your personal information. To the extent advertising and analytics SDKs operate as "sharing" for cross-context behavioral advertising, you may opt out as described in Section 7.
+- **Right to Opt Out of Sale/Sharing** — you may request an opt-out of covered advertising disclosures as described in Section 7.
 - **Right to Limit Use of Sensitive Personal Information** — we do not use or disclose sensitive personal information for purposes that would trigger this right.
 - **Right to Non-Discrimination** — we will not discriminate against you for exercising your CCPA rights.
 
-To exercise these rights, please use the contact channel inside the App. We will respond within 45 days as required by California law.
+To exercise these rights, email dmitriyveselov8@gmail.com. We will respond within 45 days as required by California law.
 
 ## 10. Do Not Track Signals (CalOPPA)
 
@@ -112,17 +115,17 @@ California law requires us to disclose how we respond to Do Not Track (DNT) sign
 ## 11. Your Privacy Rights (All Users)
 
 Regardless of your location, you may:
-- Access your account information through App settings.
+- View your profile in the App.
 - Update or correct your profile at any time in the App.
-- Request deletion of your account and associated data through the contact channel in the App.
+- Request deletion of personal data we hold by emailing dmitriyveselov8@gmail.com.
 
 We will respond to verified requests within 30 days.
 
 ## 12. Data Retention
 
-We retain your personal information for as long as your account is active or as needed to provide services. If you delete your account, we will delete or anonymize your personal information within 30 days, unless retention is required by law.
+You can remove your local profile by clearing the App’s storage in Android settings. This also removes your local simulator progress. We retain personal information for as long as needed to provide the services. We delete or anonymize information we hold within 30 days of a verified deletion request unless retention is required by law.
 
-Analytics, attribution, and crash data retained by our third-party providers are subject to each provider's own retention policies (for example, Google Analytics typically retains event data for up to 14 months; AppsFlyer and Yandex AppMetrica set their own retention windows).
+Advertising, analytics, attribution, and crash data retained by our third-party providers are subject to each provider's own retention policies (for example, Google Analytics typically retains event data for up to 14 months; AppsFlyer and Yandex AppMetrica set their own retention windows).
 
 ## 13. Data Security
 
@@ -138,4 +141,4 @@ We may update this Privacy Policy periodically. When we make material changes, w
 
 ## 16. Contact Us
 
-For any questions, requests, or concerns about this Privacy Policy, please use the contact information provided inside the App (Settings → About → Contact). We aim to respond to privacy-related inquiries within 5 business days.
+For any questions, requests, or concerns about this Privacy Policy, email dmitriyveselov8@gmail.com. We aim to respond to privacy-related inquiries within 5 business days.
